@@ -59,7 +59,7 @@
           I got my master degree from CUHK, advised by <a href="https://www.cse.cuhk.edu.hk/~jcheng/" target="_blank">Prof. James Cheng</a>. I also got my B.E. degree from BJTU, advised by <a href="https://faculty.bjtu.edu.cn/8793/" target="_blank">Prof. Huaiyu Wan</a>. I worked as a research intern in the DCAI group of PKU, advised by <a href="https://zwt233.github.io/" target="_blank">Prof. Wentao Zhang</a>. I also spent some time building <a class="link" href="https://github.com/Kasma-Inc/Sagi" target="_blank">DeepSearch agents</a>, during my internship at <a class="link" href="https://kasma.ai/" target="_blank">Kasma.ai</a>.
         </p>
         <p>
-          My current research focuses on Evolving Agents, World Models, and LLM Memory. I enjoy building interesting systems and I'm also trying to write some blog posts from time to time.
+          My current research focuses on Evolving Agents, LLM Memory and Post-Training. I enjoy building interesting systems and I'm also trying to write some blog posts from time to time.
         </p>
       <p class="profile-links">Find me on <a href="https://scholar.google.com/citations?hl=zh-CN&user=tWnT7wEAAAAJ">Google Scholar</a>, <a href="https://github.com/hhy-huang">GitHub</a>, and <a href="https://x.com/haoy0911">X</a>.</p>
     </section>
@@ -140,6 +140,37 @@
               <a class="link" href="https://github.com/hhy-huang/HiRAG" target="_blank" style="text-decoration: none; margin-left: 5px;"><img src="https://img.shields.io/github/stars/hhy-huang/HiRAG?style=social" alt="GitHub Stars" style="vertical-align: middle;"></a>
               <a class="link" href="https://github.com/hhy-huang/HiRAG/network/members" target="_blank" style="text-decoration: none; margin-left: 5px;"><img src="https://img.shields.io/github/forks/hhy-huang/HiRAG?style=social" alt="GitHub Forks" style="vertical-align: middle;"></a>
             </p>
+          </li>
+          <li class="project-videos-item">
+            <div class="featured-videos">
+              <div class="video-card">
+                <div class="video-embed" data-youtube-id="LV0jRVXtx80" data-video-title="HiRAG: Hierarchical Reasoning for GraphRAG (BEST RAG?)">
+                  <button type="button" class="video-poster" aria-label="Play video: HiRAG: Hierarchical Reasoning for GraphRAG (BEST RAG?)">
+                    <img src="https://i.ytimg.com/vi/LV0jRVXtx80/maxresdefault.jpg" alt="HiRAG: Hierarchical Reasoning for GraphRAG (BEST RAG?)" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/LV0jRVXtx80/hqdefault.jpg';">
+                    <span class="video-overlay-header">
+                      <span class="video-overlay-title">HiRAG: Hierarchical Reasoning for GraphRAG (BEST RAG?)</span>
+                      <span class="video-overlay-channel">Discover AI</span>
+                    </span>
+                    <span class="video-play-btn" aria-hidden="true">
+                      <svg viewBox="0 0 68 48" width="50" height="36">
+                        <path class="video-play-btn-bg" d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z"/>
+                        <path fill="#fff" d="M45 24 27 14v20"/>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+                <p class="video-caption">
+                  <a href="https://www.youtube.com/watch?v=LV0jRVXtx80" target="_blank" rel="noopener noreferrer">Discover AI</a>
+                  — HiRAG: Hierarchical Reasoning for GraphRAG (BEST RAG?)
+                </p>
+                <div class="video-meta">
+                  <a class="video-views-badge" href="https://www.youtube.com/watch?v=LV0jRVXtx80" target="_blank" rel="noopener noreferrer" data-youtube-id="LV0jRVXtx80" data-fallback-views="10665">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 5C6.5 5 2 8.6 1 12c1 3.4 5.5 7 11 7s10-3.6 11-7c-1-3.4-5.5-7-11-7zm0 11.5A4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 0 1 0 9zm0-7A2.5 2.5 0 1 0 12 14.5 2.5 2.5 0 0 0 12 9.5z"/></svg>
+                    <span class="video-views-count">10,665 views</span>
+                  </a>
+                </div>
+              </div>
+            </div>
           </li>
         </ul>
       </div>
@@ -676,6 +707,42 @@
       <p class="text-muted">Last updated: Nov. 2026.</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      document.querySelectorAll('.video-embed[data-youtube-id]').forEach(function (container) {
+        var btn = container.querySelector('.video-poster');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          var videoId = container.getAttribute('data-youtube-id');
+          var title = container.getAttribute('data-video-title') || 'YouTube video player';
+          var iframe = document.createElement('iframe');
+          iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?autoplay=1';
+          iframe.title = title;
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+          iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+          iframe.allowFullscreen = true;
+          container.innerHTML = '';
+          container.appendChild(iframe);
+        });
+      });
+
+      var badges = document.querySelectorAll('.video-views-badge[data-youtube-id]');
+      badges.forEach(function (badge) {
+        var videoId = badge.getAttribute('data-youtube-id');
+        var fallback = parseInt(badge.getAttribute('data-fallback-views') || '0', 10);
+        var countEl = badge.querySelector('.video-views-count');
+        if (!videoId || !countEl) return;
+        fetch('https://returnyoutubedislikeapi.com/votes?videoId=' + encodeURIComponent(videoId))
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .then(function (data) {
+            if (data && typeof data.viewCount === 'number' && data.viewCount > fallback) {
+              countEl.textContent = data.viewCount.toLocaleString('en-US') + ' views';
+            }
+          })
+          .catch(function () {});
+      });
+    })();
+  </script>
 </body>
 
 </html>
